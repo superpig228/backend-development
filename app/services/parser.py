@@ -5,7 +5,6 @@ import frontmatter
 RECIPES_DIR = Path(__file__).resolve().parents[2] / "recipes"
 
 def load_recipes() -> list[dict]:
-    """Загрузить рецепты из Markdown с YAML front matter."""
     recipes = []
     for path in sorted(RECIPES_DIR.glob("*.md")):
         post = frontmatter.load(path)
