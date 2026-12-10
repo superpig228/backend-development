@@ -1,4 +1,3 @@
-"""Поиск с попыткой векторной индексации и резервом по ключевым словам."""
 from functools import lru_cache
 import re
 from .parser import get_recipes_cached
