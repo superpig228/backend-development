@@ -3,7 +3,6 @@ from .parser import get_recipes_cached
 from .search import semantic_search
 
 def answer_question(question: str) -> dict:
-    """Найти контекст и сформировать ответ с источниками."""
     hits = semantic_search(question, top_k=3)
     ids = {hit["id"] for hit in hits}
     recipes = [r for r in get_recipes_cached() if r["id"] in ids]
