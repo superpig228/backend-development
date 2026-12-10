@@ -1,5 +1,8 @@
-.venv/
 __pycache__/
-.env
-chroma_db/
-.pytest_cache/
+*.py[cod]
+backend/.venv/
+backend/.env
+backend/chroma_db/
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
