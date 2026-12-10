@@ -2,7 +2,6 @@ import networkx as nx
 from .parser import get_recipes_cached
 
 def build_graph() -> nx.Graph:
-    """Построить граф блюд, ингредиентов, кухонь и диет."""
     graph = nx.Graph()
     for recipe in get_recipes_cached():
         dish = recipe["name"]
